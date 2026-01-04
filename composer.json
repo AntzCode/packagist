@@ -1,0 +1,6 @@
+{
+    "name": "antzcode/packagist",
+    "description": "Placeholder package to reserve the vendor name.",
+    "version": "1.0.0",
+    "require": {}
+}
